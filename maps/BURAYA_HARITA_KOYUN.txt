@@ -1,0 +1,7 @@
+SLAM ile urettigin harita dosyalarini BURAYA kopyala:
+
+    cp ~/map.pgm  ~/turtlebot3_ws/src/tb3_gezgin_py/maps/
+    cp ~/map.yaml ~/turtlebot3_ws/src/tb3_gezgin_py/maps/
+
+Teslim edilecekler arasinda map.pgm ve map.yaml var; GitHub'a bu klasorle
+birlikte yuklenmeli. (Bu .txt dosyasini silebilirsin.)

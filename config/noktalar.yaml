@@ -1,0 +1,15 @@
+# Haritada gezilecek 5 nokta. Dugum adi 'gezgin' ile anahtar ayni olmali.
+# x, y  -> metre (map cercevesinde)
+# yaw   -> radyan (0 = +x yonu, 1.57 = +y, 3.14 = -x, -1.57 = -y)
+# Listelerin uzunlugu esit olmali (5'er eleman).
+#
+# Not: Degerler turtlebot3_world icin engellerden uzak, ulasilabilir
+# noktalara gore secildi. Kendi haritanda engele denk gelirse buradan
+# degistir; kodu tekrar derlemene gerek yok (sadece --params-file yeniden ver).
+
+gezgin:
+  ros__parameters:
+    baslangic: [0.0, 0.0, 0.0]          # robotun dogdugu konum (x, y, yaw)
+    x:   [ 1.5,  1.5, -1.5, -1.5,  0.0]
+    y:   [ 0.0,  1.5,  1.5, -1.5, -1.5]
+    yaw: [ 0.0,  1.57, 3.14, -1.57, 0.0]
